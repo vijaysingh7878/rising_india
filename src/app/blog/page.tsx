@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import BlogListClient from "@/components/BlogListClient";
-import { blogPosts, siteConfig } from "@/data/siteContent";
+import { blogPosts, siteConfig } from "@/data/siteContent"; 
 
 export const metadata: Metadata = {
   title: `Blog - Digital Marketing Insights | ${siteConfig.brandName}`,
